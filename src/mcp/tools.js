@@ -541,5 +541,269 @@ export const totvsTools = [
     async execute(args, apiClient) {
       return await apiClient.humanResources.getPayrollReport(args.params);
     }
+  },
+
+  // ========================================
+  // MANUFACTURING TOOLS
+  // ========================================
+  
+  {
+    name: 'get_production_plans',
+    description: 'Get production plans from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getProductionPlans(args.params);
+    }
+  },
+  
+  {
+    name: 'get_work_orders',
+    description: 'Get work orders from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getWorkOrders(args.params);
+    }
+  },
+  
+  {
+    name: 'get_bills_of_materials',
+    description: 'Get bills of materials from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getBillsOfMaterials(args.params);
+    }
+  },
+  
+  {
+    name: 'get_quality_inspections',
+    description: 'Get quality inspections from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getQualityInspections(args.params);
+    }
+  },
+  
+  {
+    name: 'get_equipment',
+    description: 'Get equipment from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getEquipment(args.params);
+    }
+  },
+  
+  {
+    name: 'get_work_centers',
+    description: 'Get work centers from TOTVS Manufacturing',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.manufacturing.getWorkCenters(args.params);
+    }
+  },
+
+  // ========================================
+  // EDUCATIONAL TOOLS
+  // ========================================
+  
+  {
+    name: 'get_students',
+    description: 'Get list of students from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getStudents(args.params);
+    }
+  },
+  
+  {
+    name: 'get_courses',
+    description: 'Get list of courses from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getCourses(args.params);
+    }
+  },
+  
+  {
+    name: 'get_classes',
+    description: 'Get list of classes from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getClasses(args.params);
+    }
+  },
+  
+  {
+    name: 'get_faculty',
+    description: 'Get list of faculty from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getFaculty(args.params);
+    }
+  },
+  
+  {
+    name: 'get_enrollments',
+    description: 'Get enrollments from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getEnrollments(args.params);
+    }
+  },
+  
+  {
+    name: 'get_assignments',
+    description: 'Get assignments from TOTVS Educational',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.educational.getAssignments(args.params);
+    }
+  },
+
+  // ========================================
+  // DISTRIBUTION & LOGISTICS TOOLS
+  // ========================================
+  
+  {
+    name: 'get_warehouses',
+    description: 'Get warehouses from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getWarehouses(args.params);
+    }
+  },
+  
+  {
+    name: 'get_vehicles',
+    description: 'Get vehicles from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getVehicles(args.params);
+    }
+  },
+  
+  {
+    name: 'get_routes',
+    description: 'Get routes from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getRoutes(args.params);
+    }
+  },
+  
+  {
+    name: 'get_shipments',
+    description: 'Get shipments from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getShipments(args.params);
+    }
+  },
+  
+  {
+    name: 'get_supply_chains',
+    description: 'Get supply chains from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getSupplyChains(args.params);
+    }
+  },
+  
+  {
+    name: 'get_drivers',
+    description: 'Get drivers from TOTVS Distribution & Logistics',
+    inputSchema: { 
+      type: 'object', 
+      properties: { 
+        params: { type: 'object', description: 'Optional query parameters' } 
+      } 
+    },
+    async execute(args, apiClient) {
+      return await apiClient.distributionLogistics.getDrivers(args.params);
+    }
   }
 ]; 

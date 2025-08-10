@@ -6,6 +6,9 @@ import { TOTVSProductsClient } from './products.js';
 import { TOTVSFinancialClient } from './financial.js';
 import { TOTVSAgribusinessClient } from './agribusiness.js';
 import { TOTVSHumanResourcesClient } from './human-resources.js';
+import { TOTVSManufacturingClient } from './manufacturing.js';
+import { TOTVSEducationalClient } from './educational.js';
+import { TOTVSDistributionLogisticsClient } from './distribution-logistics.js';
 
 export class TOTVSAPIClient {
   constructor(config) {
@@ -25,6 +28,9 @@ export class TOTVSAPIClient {
     this.financial = new TOTVSFinancialClient(this);
     this.agribusiness = new TOTVSAgribusinessClient(this);
     this.humanResources = new TOTVSHumanResourcesClient(this);
+    this.manufacturing = new TOTVSManufacturingClient(this);
+    this.educational = new TOTVSEducationalClient(this);
+    this.distributionLogistics = new TOTVSDistributionLogisticsClient(this);
     
     // Initialize axios instance
     this.axios = axios.create({
@@ -319,5 +325,68 @@ export class TOTVSAPIClient {
   
   async deleteEmployee(id) {
     return this.humanResources.deleteEmployee(id);
+  }
+  
+  // Manufacturing endpoints (delegated to manufacturing client)
+  async getProductionPlans(params = {}) {
+    return this.manufacturing.getProductionPlans(params);
+  }
+  
+  async getWorkOrders(params = {}) {
+    return this.manufacturing.getWorkOrders(params);
+  }
+  
+  async getBillsOfMaterials(params = {}) {
+    return this.manufacturing.getBillsOfMaterials(params);
+  }
+  
+  async getQualityInspections(params = {}) {
+    return this.manufacturing.getQualityInspections(params);
+  }
+  
+  async getEquipment(params = {}) {
+    return this.manufacturing.getEquipment(params);
+  }
+  
+  // Educational endpoints (delegated to educational client)
+  async getStudents(params = {}) {
+    return this.educational.getStudents(params);
+  }
+  
+  async getCourses(params = {}) {
+    return this.educational.getCourses(params);
+  }
+  
+  async getClasses(params = {}) {
+    return this.educational.getClasses(params);
+  }
+  
+  async getFaculty(params = {}) {
+    return this.educational.getFaculty(params);
+  }
+  
+  async getEnrollments(params = {}) {
+    return this.educational.getEnrollments(params);
+  }
+  
+  // Distribution & Logistics endpoints (delegated to distribution logistics client)
+  async getWarehouses(params = {}) {
+    return this.distributionLogistics.getWarehouses(params);
+  }
+  
+  async getVehicles(params = {}) {
+    return this.distributionLogistics.getVehicles(params);
+  }
+  
+  async getRoutes(params = {}) {
+    return this.distributionLogistics.getRoutes(params);
+  }
+  
+  async getShipments(params = {}) {
+    return this.distributionLogistics.getShipments(params);
+  }
+  
+  async getSupplyChains(params = {}) {
+    return this.distributionLogistics.getSupplyChains(params);
   }
 } 

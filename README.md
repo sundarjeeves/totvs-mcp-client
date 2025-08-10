@@ -257,6 +257,122 @@ This document provides a comprehensive overview of all APIs covered in the TOTVS
 
 ---
 
+## 🏭 MANUFACTURING APIs
+
+### Production Planning
+- `GET /manufacturing/production-plans` - Get production plans
+- `POST /manufacturing/production-plans` - Create production plan
+- `PUT /manufacturing/production-plans/{id}` - Update production plan
+- `DELETE /manufacturing/production-plans/{id}` - Delete production plan
+- `GET /manufacturing/production-schedule` - Get production schedule
+
+### Work Orders
+- `GET /manufacturing/work-orders` - Get work orders
+- `POST /manufacturing/work-orders` - Create work order
+- `PUT /manufacturing/work-orders/{id}` - Update work order
+- `POST /manufacturing/work-orders/{id}/start` - Start work order
+- `POST /manufacturing/work-orders/{id}/complete` - Complete work order
+
+### Quality Control
+- `GET /manufacturing/quality-inspections` - Get quality inspections
+- `POST /manufacturing/quality-inspections` - Create quality inspection
+- `POST /manufacturing/quality-inspections/{id}/approve` - Approve inspection
+- `POST /manufacturing/quality-inspections/{id}/reject` - Reject inspection
+
+### Equipment Management
+- `GET /manufacturing/equipment` - Get equipment
+- `POST /manufacturing/equipment` - Create equipment
+- `PUT /manufacturing/equipment/{id}` - Update equipment
+- `GET /manufacturing/equipment/{id}/maintenance` - Get maintenance schedule
+
+**MCP Tools Available:**
+- `get_production_plans` - Get production plans
+- `get_work_orders` - Get work orders
+- `get_bills_of_materials` - Get bills of materials
+- `get_quality_inspections` - Get quality inspections
+- `get_equipment` - Get equipment
+- `get_work_centers` - Get work centers
+
+---
+
+## 🎓 EDUCATIONAL APIs
+
+### Student Management
+- `GET /educational/students` - Get students
+- `POST /educational/students` - Create student
+- `PUT /educational/students/{id}` - Update student
+- `DELETE /educational/students/{id}` - Delete student
+- `GET /educational/students/{id}/enrollments` - Get student enrollments
+
+### Course Management
+- `GET /educational/courses` - Get courses
+- `POST /educational/courses` - Create course
+- `PUT /educational/courses/{id}` - Update course
+- `DELETE /educational/courses/{id}` - Delete course
+- `GET /educational/courses/{id}/syllabus` - Get course syllabus
+
+### Class Management
+- `GET /educational/classes` - Get classes
+- `POST /educational/classes` - Create class
+- `PUT /educational/classes/{id}` - Update class
+- `DELETE /educational/classes/{id}` - Delete class
+- `GET /educational/classes/{id}/students` - Get class students
+
+### Faculty Management
+- `GET /educational/faculty` - Get faculty
+- `POST /educational/faculty` - Create faculty member
+- `PUT /educational/faculty/{id}` - Update faculty member
+- `GET /educational/faculty/{id}/workload` - Get faculty workload
+
+**MCP Tools Available:**
+- `get_students` - Get students
+- `get_courses` - Get courses
+- `get_classes` - Get classes
+- `get_faculty` - Get faculty
+- `get_enrollments` - Get enrollments
+- `get_assignments` - Get assignments
+
+---
+
+## 🚚 DISTRIBUTION & LOGISTICS APIs
+
+### Warehouse Management
+- `GET /distribution/warehouses` - Get warehouses
+- `POST /distribution/warehouses` - Create warehouse
+- `PUT /distribution/warehouses/{id}` - Update warehouse
+- `DELETE /distribution/warehouses/{id}` - Delete warehouse
+- `GET /distribution/warehouses/{id}/capacity` - Get warehouse capacity
+
+### Transportation
+- `GET /distribution/vehicles` - Get vehicles
+- `POST /distribution/vehicles` - Create vehicle
+- `PUT /distribution/vehicles/{id}` - Update vehicle
+- `GET /distribution/vehicles/{id}/status` - Get vehicle status
+- `GET /distribution/vehicles/{id}/maintenance` - Get maintenance schedule
+
+### Route Planning
+- `GET /distribution/routes` - Get routes
+- `POST /distribution/routes` - Create route
+- `PUT /distribution/routes/{id}` - Update route
+- `POST /distribution/routes/{id}/optimize` - Optimize route
+- `GET /distribution/routes/{id}/stops` - Get route stops
+
+### Supply Chain
+- `GET /distribution/supply-chains` - Get supply chains
+- `POST /distribution/supply-chains` - Create supply chain
+- `PUT /distribution/supply-chains/{id}` - Update supply chain
+- `GET /distribution/supply-chains/{id}/nodes` - Get supply chain nodes
+
+**MCP Tools Available:**
+- `get_warehouses` - Get warehouses
+- `get_vehicles` - Get vehicles
+- `get_routes` - Get routes
+- `get_shipments` - Get shipments
+- `get_supply_chains` - Get supply chains
+- `get_drivers` - Get drivers
+
+---
+
 ## 🔍 SEARCH & UTILITY APIs
 
 ### Search and Validation

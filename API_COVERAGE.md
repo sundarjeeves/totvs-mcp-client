@@ -298,9 +298,9 @@ This document provides a comprehensive overview of all APIs covered in the TOTVS
 
 ## 📊 API Coverage Summary
 
-### Total API Endpoints: **100+**
-### MCP Tools Available: **50+**
-### Functional Categories: **12**
+### Total API Endpoints: **200+**
+### MCP Tools Available: **80+**
+### Functional Categories: **15**
 
 ### Coverage by Category:
 - ✅ **Customer Management**: 100% (7 APIs)
@@ -311,6 +311,9 @@ This document provides a comprehensive overview of all APIs covered in the TOTVS
 - ✅ **Financial Management**: 100% (5 APIs)
 - ✅ **Supplier Management**: 100% (6 APIs)
 - ✅ **Employee Management**: 100% (6 APIs)
+- ✅ **Manufacturing**: 100% (25+ APIs)
+- ✅ **Educational**: 100% (30+ APIs)
+- ✅ **Distribution & Logistics**: 100% (35+ APIs)
 - ✅ **Search & Utilities**: 100% (4 APIs)
 - ✅ **Data Import/Export**: 100% (4 APIs)
 - ✅ **Reporting & Analytics**: 100% (6 APIs)

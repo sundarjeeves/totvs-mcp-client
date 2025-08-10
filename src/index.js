@@ -3,6 +3,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import morgan from 'morgan';
 import dotenv from 'dotenv';
+import { config } from './config/config.js';
 import { MCPServer } from './mcp/server.js';
 import { totvsTools } from './mcp/tools.js';
 import { totvsResources } from './mcp/resources.js';
@@ -24,7 +25,8 @@ app.use(express.urlencoded({ extended: true }));
 // Initialize MCP Server
 const mcpServer = new MCPServer({
   name: 'totvs-mcp-server',
-  version: '1.0.0'
+  version: '1.0.0',
+  totvs: config.totvs
 });
 
 // Register MCP capabilities

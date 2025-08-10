@@ -7,7 +7,7 @@ export class MCPServer {
     this.tools = new Map();
     this.resources = new Map();
     this.prompts = new Map();
-    this.apiClient = new TOTVSAPIClient();
+    this.apiClient = new TOTVSAPIClient(config.totvs);
   }
 
   addTools(tools) {

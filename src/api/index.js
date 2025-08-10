@@ -10,6 +10,9 @@ export { TOTVSProductsClient } from './products.js';
 export { TOTVSFinancialClient } from './financial.js';
 export { TOTVSAgribusinessClient } from './agribusiness.js';
 export { TOTVSHumanResourcesClient } from './human-resources.js';
+export { TOTVSManufacturingClient } from './manufacturing.js';
+export { TOTVSEducationalClient } from './educational.js';
+export { TOTVSDistributionLogisticsClient } from './distribution-logistics.js';
 
 // Main TOTVS API Client (for backward compatibility)
 export { TOTVSAPIClient } from './totvs-client.js'; 
