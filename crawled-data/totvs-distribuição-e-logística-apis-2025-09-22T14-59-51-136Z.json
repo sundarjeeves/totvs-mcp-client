@@ -1,0 +1,79 @@
+{
+  "category": "Distribuição e Logística",
+  "count": 4,
+  "apis": [
+    {
+      "id": "api-11",
+      "title": "Pedidos",
+      "description": "Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Winthor",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "PedidosVersão: 1.000 Descrição: API de Pedidos de Venda TOTVS Disponível em:Winthor+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-12",
+      "title": "Pedidos",
+      "description": "Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Winthor",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "PedidosVersão: 1.000 Descrição: API de Pedidos de Venda TOTVS Disponível em:Winthor+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-15",
+      "title": "Prazo permanência",
+      "description": "Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência",
+      "version": "2.000",
+      "availableIn": [
+        "Sara",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Prazo permanênciaVersão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência Disponível em:Sara+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-16",
+      "title": "Prazo permanência",
+      "description": "Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência",
+      "version": "2.000",
+      "availableIn": [
+        "Sara",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Prazo permanênciaVersão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência Disponível em:Sara+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:59:51.138Z"
+}

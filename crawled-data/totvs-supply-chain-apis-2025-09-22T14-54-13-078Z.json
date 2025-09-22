@@ -1,0 +1,43 @@
+{
+  "category": "Supply Chain",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-7",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    },
+    {
+      "id": "api-8",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:54:13.085Z"
+}

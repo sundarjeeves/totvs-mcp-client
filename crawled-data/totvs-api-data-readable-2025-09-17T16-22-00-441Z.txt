@@ -1,0 +1,18 @@
+TOTVS API Documentation Crawled Data
+=====================================
+
+CATEGORIES:
+1. TOTVS DEVELOPERS API REFERENCE (NAV)
+2. TOTVS DEVELOPERS (A)
+3. API REFERENCE (DIV)
+4. API REFERENCE (DIV)
+5. API REFERENCE (A)
+6. TOTVS DEVELOPERS (H1)
+7. Processos seletivos (venda online de cursos) (H1)
+8. Cotação de Compra (H1)
+9. Appointment (H1)
+10. Insumos para Projetos (H1)
+11. Equipment Resource Type API (H1)
+12. Centro de Custo (H1)
+13. API (H5)
+

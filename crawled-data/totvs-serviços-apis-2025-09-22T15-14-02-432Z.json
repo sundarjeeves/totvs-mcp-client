@@ -1,0 +1,4529 @@
+{
+  "category": "Serviços",
+  "count": 223,
+  "apis": [
+    {
+      "id": "product-Serviços-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "Serviços",
+      "contextType": "product",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "product-Serviços-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "Serviços",
+      "contextType": "product",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "product-Serviços-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "Serviços",
+      "contextType": "product",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-239",
+      "title": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-241",
+      "title": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-245",
+      "title": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-249",
+      "title": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS",
+      "version": "2.000",
+      "availableIn": [
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-239",
+      "title": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-241",
+      "title": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-245",
+      "title": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-249",
+      "title": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS",
+      "version": "2.000",
+      "availableIn": [
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-263",
+      "title": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-271",
+      "title": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-239",
+      "title": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-241",
+      "title": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-245",
+      "title": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-249",
+      "title": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS",
+      "version": "2.000",
+      "availableIn": [
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-263",
+      "title": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-271",
+      "title": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-239",
+      "title": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-241",
+      "title": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-245",
+      "title": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-249",
+      "title": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS",
+      "version": "2.000",
+      "availableIn": [
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-263",
+      "title": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-271",
+      "title": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-5",
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-11",
+      "title": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Perfil de AprovaçãoVersão: 1.000 Descrição: API para cadastro de Perfil de Aprovação produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:LogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-13",
+      "title": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EventosVersão: 1.000 Descrição: API para retornar os eventos, para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-27",
+      "title": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Painel de Impressão da CAT",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Painel de Impressão da CATVersão: 1.000 Descrição: API do Painel de Impressão da CAT Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-35",
+      "title": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SuspectsVersão: 1.000 Descrição: API para a entidade Suspects (Suspects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-49",
+      "title": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Classe de ValorVersão: 1.000 Descrição: API para Cadastro de Classe de Valor - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-63",
+      "title": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter a lista de eventos do TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Lista de eventosVersão: 1.000 Descrição: API para obter a lista de eventos do TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-85",
+      "title": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ComprasVersão: 1.000 Descrição: API para Cadastro de Grupo de Compras (purchaseGroups) TOTVS. Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-91",
+      "title": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Unidade de MedidaVersão: 1.000 Descrição: API para informações de Unidade de Medida para Unidade de Medida TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-95",
+      "title": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Item ContábilVersão: 1.000 Descrição: API para a entidade Item Contábil para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-105",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-109",
+      "title": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API do Evento Totalizador S-5503",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Evento Totalizador S-5503Versão: 1.000 Descrição: API do Evento Totalizador S-5503 Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-117",
+      "title": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "MarcaVersão: 1.000 Descrição: API para informações de Marca para Marca de Produto TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-123",
+      "title": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RMS",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "VendedoresVersão: 1.000 Descrição: API para realizar o gerenciamento de vendedores nos produtos TOTVS Disponível em:RMS+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-151",
+      "title": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.",
+      "version": "1.00",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "SellerVersão: 1.00 Descrição: API para informações do Vendedor para Produtos TOTVS.  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-153",
+      "title": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CambioVersão: 1.000 Descrição: API para a entidade Cambio (CurrencyQuote) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-175",
+      "title": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FiliaisVersão: 1.000 Descrição: API para obter o código da empresa e código da filial no TAF Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-177",
+      "title": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "TransportadoraVersão: 1.000 Descrição: API para a entidade Transportadora (Carrier) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-179",
+      "title": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ContatosVersão: 1.000 Descrição: API para a entidade Contatos (Contact) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-191",
+      "title": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AprovadoresVersão: 1.000 Descrição: API para cadastro de Aprovadores (Approvers) dos produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-195",
+      "title": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS",
+      "version": "1.002",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Locais de EstoqueVersão: 1.002 Descrição: API para informações de Locais de Estoque para Produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-197",
+      "title": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para obter informações do coletor",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Datasul",
+        "Logix",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ColetorVersão: 1.000 Descrição: API para obter informações do coletor Disponível em:Protheus+ 3Também disponível em:RMDatasulLogixAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-227",
+      "title": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Calendário ContábilVersão: 1.000 Descrição: API para Cadastro de Calendário Contábil - Produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-239",
+      "title": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "NotasVersão: 1.000 Descrição: API para a entidade Notas (Notes) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-241",
+      "title": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Grupo de ProdutoVersão: 1.000 Descrição: API para informações de Grupo de Produto para Produtos TOTVS  Disponível em:RM+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-245",
+      "title": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Comissão de VendaVersão: 1.000 Descrição: API para Comissão de Vendas (SalesCharge) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-249",
+      "title": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS",
+      "version": "2.000",
+      "availableIn": [
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Canal de VendaVersão: 2.000 Descrição: API para a entidade Canal de Venda (SalesChannel) para produtos TOTVS Disponível em:Datasul+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-263",
+      "title": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "EndereçosVersão: 1.000 Descrição: API para informações de Endereços para Produtos TOTVS  Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "pagination-load-more-271",
+      "title": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:",
+      "description": "Versão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Datasul",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "context": "load-more",
+      "contextType": "pagination",
+      "element": "DIV",
+      "className": "card",
+      "fullText": "ProspectsVersão: 1.000 Descrição: API para a entidade Prospects (Prospects) para produtos TOTVS Disponível em:Protheus+ 1Também disponível em:DatasulAgrupadores:Serviços+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T15:14:02.441Z"
+}

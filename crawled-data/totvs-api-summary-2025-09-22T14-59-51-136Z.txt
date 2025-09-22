@@ -1,0 +1,84 @@
+TOTVS API Comprehensive Summary
+================================
+
+Total APIs Found: 12
+Total Categories: 0
+Total Products: 0
+
+CATEGORIES:
+
+PRODUCTS:
+
+API DETAILS:
+1. Apontamento de Visita
+   Version: 1.000
+   Available in: Protheus, Serviços
+   Groups: + 0, Serviços, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS
+
+2. Apontamento de Visita
+   Version: 1.000
+   Available in: Protheus, Serviços
+   Groups: + 0, Serviços, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS
+
+3. Conta Corrente Cooperado
+   Version: 1.100
+   Available in: Central de Obrigacoes - DIOPS, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado
+
+4. Conta Corrente Cooperado
+   Version: 1.100
+   Available in: Central de Obrigacoes - DIOPS, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado
+
+5. Pedidos
+   Version: 1.000
+   Available in: Winthor, Distribuição e Logística
+   Groups: + 0, Distribuição e Logística, + 0
+   Description: Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS
+
+6. Pedidos
+   Version: 1.000
+   Available in: Winthor, Distribuição e Logística
+   Groups: + 0, Distribuição e Logística, + 0
+   Description: Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS
+
+7. Prazo permanência
+   Version: 2.000
+   Available in: Sara, Distribuição e Logística
+   Groups: + 0, Distribuição e Logística, + 0
+   Description: Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência
+
+8. Prazo permanência
+   Version: 2.000
+   Available in: Sara, Distribuição e Logística
+   Groups: + 0, Distribuição e Logística, + 0
+   Description: Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência
+
+9. FreightInvoices
+   Version: 1.000
+   Available in: Protheus, Gestão de Frete Embarcador
+   Groups: + 0, Gestão de Frete Embarcador, + 0
+   Description: Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS
+
+10. FreightInvoices
+   Version: 1.000
+   Available in: Protheus, Gestão de Frete Embarcador
+   Groups: + 0, Gestão de Frete Embarcador, + 0
+   Description: Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS
+
+11. CoverageModuleGroup
+   Version: 1.000
+   Available in: GPS, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS
+
+12. CoverageModuleGroup
+   Version: 1.000
+   Available in: GPS, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS
+

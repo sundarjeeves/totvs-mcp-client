@@ -1,0 +1,43 @@
+{
+  "category": "Gestão de Frete Embarcador",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-19",
+      "title": "FreightInvoices",
+      "description": "Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Gestão de Frete Embarcador"
+      ],
+      "groups": [
+        "+ 0",
+        "Gestão de Frete Embarcador",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "FreightInvoicesVersão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Gestão de Frete Embarcador+ 0Também disponível em:"
+    },
+    {
+      "id": "api-20",
+      "title": "FreightInvoices",
+      "description": "Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Gestão de Frete Embarcador"
+      ],
+      "groups": [
+        "+ 0",
+        "Gestão de Frete Embarcador",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FreightInvoicesVersão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Gestão de Frete Embarcador+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:59:51.139Z"
+}

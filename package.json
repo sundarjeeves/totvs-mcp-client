@@ -1,31 +1,43 @@
 {
-  "name": "totvs-mcp-server",
+  "name": "totvs-mcp-client",
   "version": "1.0.0",
-  "description": "MCP Server for TOTVS APIs",
-  "main": "src/index.js",
+  "description": "Comprehensive TOTVS API MCP Client with all discovered APIs",
+  "main": "src/api/index.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js",
-    "test": "jest"
+    "start": "node src/mcp/comprehensive-server.js",
+    "test": "node run-tests.js",
+    "test:api": "node test-api-clients.js",
+    "test:mcp": "node test-mcp-server.js",
+    "test:integration": "node test-integration.js",
+    "test:protocol": "node test-mcp-protocol.js",
+    "generate-all": "node generate-all-mcp.js",
+    "crawl-apis": "node comprehensive-crawler.js",
+    "generate-clients": "node mcp-client-generator.js",
+    "generate-docs": "node documentation-generator.js"
   },
-  "keywords": ["mcp", "totvs", "api", "server"],
-  "author": "Your Name",
+  "keywords": [
+    "totvs",
+    "api",
+    "mcp",
+    "model-context-protocol",
+    "erp",
+    "business-management"
+  ],
+  "author": "TOTVS MCP Generator",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.4.0",
-    "axios": "^1.6.0",
-    "dotenv": "^16.3.1",
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
-    "helmet": "^7.1.0",
-    "morgan": "^1.10.0"
+    "@modelcontextprotocol/sdk": "^0.4.0"
   },
   "devDependencies": {
-    "jest": "^29.7.0",
-    "nodemon": "^3.0.1"
+    "puppeteer": "^21.0.0"
   },
-  "engines": {
-    "node": ">=18.0.0"
-  }
-} 
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/totvs/mcp-client"
+  },
+  "bugs": {
+    "url": "https://github.com/totvs/mcp-client/issues"
+  },
+  "homepage": "https://github.com/totvs/mcp-client#readme"
+}

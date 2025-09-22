@@ -1,0 +1,403 @@
+{
+  "category": "+ 0",
+  "count": 22,
+  "apis": [
+    {
+      "id": "api-3",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    },
+    {
+      "id": "api-3",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    },
+    {
+      "id": "api-4",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    },
+    {
+      "id": "api-4",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    },
+    {
+      "id": "api-7",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    },
+    {
+      "id": "api-7",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    },
+    {
+      "id": "api-8",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    },
+    {
+      "id": "api-8",
+      "title": "Cotação de Compra",
+      "description": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "version": "1.000",
+      "availableIn": [
+        "Logix",
+        "Supply Chain"
+      ],
+      "groups": [
+        "+ 0",
+        "Supply Chain",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:"
+    },
+    {
+      "id": "api-11",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-11",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-12",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-12",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-15",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    },
+    {
+      "id": "api-15",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    },
+    {
+      "id": "api-16",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    },
+    {
+      "id": "api-16",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    },
+    {
+      "id": "api-19",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    },
+    {
+      "id": "api-19",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    },
+    {
+      "id": "api-20",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    },
+    {
+      "id": "api-20",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    },
+    {
+      "id": "api-23",
+      "title": "Centro de Custo",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "api-24",
+      "title": "Centro de Custo",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:51:34.949Z"
+}

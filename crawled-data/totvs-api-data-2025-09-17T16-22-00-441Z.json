@@ -1,0 +1,3006 @@
+{
+  "apis": [],
+  "endpoints": [],
+  "categories": [
+    {
+      "id": "[class*=\"nav\"]-0",
+      "name": "TOTVS DEVELOPERS API REFERENCE",
+      "element": "NAV",
+      "selector": "[class*=\"nav\"]"
+    },
+    {
+      "id": "[class*=\"nav\"]-1",
+      "name": "TOTVS DEVELOPERS",
+      "element": "A",
+      "selector": "[class*=\"nav\"]"
+    },
+    {
+      "id": "[class*=\"nav\"]-4",
+      "name": "API REFERENCE",
+      "element": "DIV",
+      "selector": "[class*=\"nav\"]"
+    },
+    {
+      "id": "[class*=\"nav\"]-5",
+      "name": "API REFERENCE",
+      "element": "DIV",
+      "selector": "[class*=\"nav\"]"
+    },
+    {
+      "id": "[class*=\"nav\"]-6",
+      "name": "API REFERENCE",
+      "element": "A",
+      "selector": "[class*=\"nav\"]"
+    },
+    {
+      "id": "h1-0",
+      "name": "TOTVS DEVELOPERS",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-2",
+      "name": "Processos seletivos (venda online de cursos)",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-3",
+      "name": "Cotação de Compra",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-4",
+      "name": "Appointment",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-5",
+      "name": "Insumos para Projetos",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-6",
+      "name": "Equipment Resource Type API",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h1-7",
+      "name": "Centro de Custo",
+      "element": "H1",
+      "selector": "h1"
+    },
+    {
+      "id": "h5-0",
+      "name": "API",
+      "element": "H5",
+      "selector": "h5"
+    }
+  ],
+  "allElements": [
+    {
+      "tag": "TITLE",
+      "classes": "",
+      "text": "TOTVS Developers",
+      "id": ""
+    },
+    {
+      "tag": "STYLE",
+      "classes": "",
+      "text": ".search-button[_ngcontent-gfl-c67], .search-text[_ngcontent-gfl-c67]{padding:0!important}.search-button[_ngcontent-gfl-c67]{font-size:1px}",
+      "id": ""
+    },
+    {
+      "tag": "STYLE",
+      "classes": "",
+      "text": "p[_ngcontent-gfl-c78]{font-size:14px;font-weight:400;font-style:normal;font-stretch:normal;line-height:1.71;letter-spacing:normal;color:#4a5c60}",
+      "id": ""
+    },
+    {
+      "tag": "STYLE",
+      "classes": "",
+      "text": "p[_ngcontent-gfl-c77]{font-size:14px;font-weight:400;font-style:normal;font-stretch:normal;line-height:1.71;letter-spacing:normal;color:#4a5c60}",
+      "id": ""
+    },
+    {
+      "tag": "TAR-HEADER",
+      "classes": "",
+      "text": "TOTVS DEVELOPERS API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "HEADER",
+      "classes": "",
+      "text": "TOTVS DEVELOPERS API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "NAV",
+      "classes": "navbar navbar-expand-lg navbar-light fixed-top",
+      "text": "TOTVS DEVELOPERS API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "container",
+      "text": "TOTVS DEVELOPERS API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "navbar-brand",
+      "text": "TOTVS DEVELOPERS",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "",
+      "text": "TOTVS DEVELOPERS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "TOTVS",
+      "text": "TOTVS",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "collapse navbar-collapse",
+      "text": "API REFERENCE",
+      "id": "navbarNavAltMarkup"
+    },
+    {
+      "tag": "DIV",
+      "classes": "navbar-nav",
+      "text": "API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "nav-item nav-link",
+      "text": "API REFERENCE",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-12 po-lg-12 po-md-12 po-sm-12 top-search",
+      "text": "API Lista de APIs",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-3 po-lg-3 po-md-3 po-sm-3 top-title",
+      "text": "API Lista de APIs",
+      "id": ""
+    },
+    {
+      "tag": "H5",
+      "classes": "",
+      "text": "API",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Lista de APIs",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "filter-list-title",
+      "text": "Agrupadores",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Saúde (104)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Saúde",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(104)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Serviços (58)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Serviços",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(58)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Agroindústria (52)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Agroindústria",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(52)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Construção e Projetos (41)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Construção e Projetos",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(41)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Recursos Humanos (39)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Recursos Humanos",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(39)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Manufatura (37)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Manufatura",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(37)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Educacional (36)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Educacional",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(36)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Distribuição e Logística (29)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Distribuição e Logística",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(29)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Backoffice (17)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Backoffice",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(17)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Foundation (13)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Foundation",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(13)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "E-Commerce (9)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "E-Commerce",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(9)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Varejo (9)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Varejo",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(9)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Gestão de Frete Embarcador (4)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Gestão de Frete Embarcador",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(4)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Supply Chain (4)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Supply Chain",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(4)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Financeiro (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Financeiro",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Geral (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Geral",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Hospitais e Clínicas (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Hospitais e Clínicas",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Seviços (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Seviços",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "TMS (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "TMS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Compras (2)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Compras",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(2)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Fiscal (2)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Fiscal",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(2)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "RH (2)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "RH",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(2)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "HR (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "HR",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "HealthCare (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "HealthCare",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Logística (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Logística",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Quality (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Quality",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "TAF (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "TAF",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "filter-list-title",
+      "text": "Produtos",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "RM (192)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(192)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Protheus (123)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Protheus",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(123)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Datasul (41)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Datasul",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(41)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "AgriAPI (40)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "AgriAPI",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(40)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Central de Obrigacoes - DIOPS (30)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Central de Obrigacoes - DIOPS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(30)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Logix (25)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Logix",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(25)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "GPS (22)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "GPS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(22)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Sara (22)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Sara",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(22)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "HAT (11)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "HAT",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(11)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Winthor (7)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Winthor",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(7)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "RMS (6)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "RMS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(6)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "ProSaude (5)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "ProSaude",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(5)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "PROXIMA-PIMS (4)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "PROXIMA-PIMS",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(4)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Central de Obrigacoes - SIB (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Central de Obrigacoes - SIB",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "TotvsChecklist (3)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "TotvsChecklist",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(3)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Central de Obrigacoes - DMED (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Central de Obrigacoes - DMED",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "Central de Obrigacoes - Monitoramento (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Central de Obrigacoes - Monitoramento",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "LI",
+      "classes": "",
+      "text": "pims (1)",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "pims",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "(1)",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "result-title",
+      "text": "Exibindo 6 de 478",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Exibindo 6 de 478",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "secondary-text po-ml-1",
+      "text": "Exibindo 6 de 478",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "card-description nowrap",
+      "text": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "RM+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Educacional+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Educacional+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Educacional+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Educacional",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Educacional",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Educacional",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-4 po-lg-4 po-md-12 po-sm-12 no-padding po-mb-3",
+      "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-API-REFERENCE-LIST-CARDS-CARD",
+      "classes": "",
+      "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card-holder",
+      "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card",
+      "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Cotação de Compra",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Cotação de Compra",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Cotação de Compra",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Cotação de Compra",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Cotação de Compra",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "card-description nowrap",
+      "text": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:Logix+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:Logix+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Logix+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Logix",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Logix",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Logix",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Supply Chain+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Supply Chain+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Supply Chain",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Supply Chain",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Supply Chain",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-4 po-lg-4 po-md-12 po-sm-12 no-padding po-mb-3",
+      "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-API-REFERENCE-LIST-CARDS-CARD",
+      "classes": "",
+      "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card-holder",
+      "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card",
+      "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Appointment",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Appointment",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Appointment",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Appointment",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Appointment",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "card-description nowrap",
+      "text": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "RM+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Saúde+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Saúde+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Saúde",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Saúde",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Saúde",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-4 po-lg-4 po-md-12 po-sm-12 no-padding po-mb-3",
+      "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-API-REFERENCE-LIST-CARDS-CARD",
+      "classes": "",
+      "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card-holder",
+      "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card",
+      "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Insumos para Projetos",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Insumos para Projetos",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Insumos para Projetos",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Insumos para Projetos",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Insumos para Projetos",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "card-description nowrap",
+      "text": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:RM+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "RM+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Construção e Projetos+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Construção e Projetos",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Construção e Projetos",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Construção e Projetos",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Equipment Resource Type API",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Equipment Resource Type API",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Equipment Resource Type API",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Equipment Resource Type API",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Equipment Resource Type API",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:AgriAPI+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:AgriAPI+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "AgriAPI+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "AgriAPI",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "AgriAPI",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "AgriAPI",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Agroindústria+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Agroindústria+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agroindústria+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Agroindústria",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Agroindústria",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Agroindústria",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-4 po-lg-4 po-md-12 po-sm-12 no-padding po-mb-3",
+      "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-API-REFERENCE-LIST-CARDS-CARD",
+      "classes": "",
+      "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "",
+      "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card-holder",
+      "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "card",
+      "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-box",
+      "text": "Centro de Custo",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "head-text",
+      "text": "Centro de Custo",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Centro de Custo",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Centro de Custo",
+      "id": ""
+    },
+    {
+      "tag": "H1",
+      "classes": "nowrap",
+      "text": "Centro de Custo",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "card-description nowrap",
+      "text": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Versão:",
+      "id": ""
+    },
+    {
+      "tag": "B",
+      "classes": "",
+      "text": "Descrição:",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Disponível em:Protheus+ 1Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Disponível em:Protheus+ 1Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Protheus+ 1",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Protheus",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Protheus",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Protheus",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 1",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 1",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 1",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 1",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "also-available-in button",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "RM",
+      "id": ""
+    },
+    {
+      "tag": "TAR-CARD-TAG",
+      "classes": "",
+      "text": "Agrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Agrupadores:Serviços+ 0Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Agrupadores:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Serviços+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "available-in-button-item button",
+      "text": "Serviços",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "Serviços",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Serviços",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "side-margins",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis po-button-sm",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "+ 0",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "PO-POPOVER",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-popover-content",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "P",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "SMALL",
+      "classes": "",
+      "text": "Também disponível em:",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-offset-xl-5 po-offset-lg-5 po-offset-md-5 po-xl-7 po-lg-7 po-md-7 po-sm-12",
+      "text": "Carregar mais APIs",
+      "id": ""
+    },
+    {
+      "tag": "PO-BUTTON",
+      "classes": "po-xl-7 po-lg-7 po-md-7 po-sm-12 button card-button card-button-position",
+      "text": "Carregar mais APIs",
+      "id": ""
+    },
+    {
+      "tag": "BUTTON",
+      "classes": "po-button po-text-ellipsis",
+      "text": "Carregar mais APIs",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "po-button-label",
+      "text": "Carregar mais APIs",
+      "id": ""
+    },
+    {
+      "tag": "TAR-FOOTER",
+      "classes": "",
+      "text": "Nossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco",
+      "id": ""
+    },
+    {
+      "tag": "FOOTER",
+      "classes": "po-xl-12 po-lg-12 po-md-12 po-sm-12",
+      "text": "Nossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-row",
+      "text": "Nossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "po-xl-10 po-lg-10 po-md-10 po-sm-10 align-stuff",
+      "text": "Nossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "text-footer",
+      "text": "Nossos canais:",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "|",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "text-footer",
+      "text": "Termos de uso",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "|",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "text-footer",
+      "text": "Política de privacidade",
+      "id": ""
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "text": "|",
+      "id": ""
+    },
+    {
+      "tag": "A",
+      "classes": "text-footer",
+      "text": "Trabalhe conosco",
+      "id": ""
+    }
+  ],
+  "allText": "\n  TOTVS DEVELOPERS API REFERENCEAPI Lista de APIs AgrupadoresSaúde (104)Serviços (58)Agroindústria (52)Construção e Projetos (41)Recursos Humanos (39)Manufatura (37)Educacional (36)Distribuição e Logística (29)Backoffice (17)Foundation (13)E-Commerce (9)Varejo (9)Gestão de Frete Embarcador (4)Supply Chain (4)Financeiro (3)Geral (3)Hospitais e Clínicas (3)Seviços (3)TMS (3)Compras (2)Fiscal (2)RH (2)HR (1)HealthCare (1)Logística (1)Quality (1)TAF (1)ProdutosRM (192)Protheus (123)Datasul (41)AgriAPI (40)Central de Obrigacoes - DIOPS (30)Logix (25)GPS (22)Sara (22)HAT (11)Winthor (7)RMS (6)ProSaude (5)PROXIMA-PIMS (4)Central de Obrigacoes - SIB (3)TotvsChecklist (3)Central de Obrigacoes - DMED (1)Central de Obrigacoes - Monitoramento (1)pims (1)Exibindo 6 de 478 Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em: Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em: AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em: Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em: Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em: Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:Carregar mais APIsNossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco\n\n\n\n\n",
+  "apiPaths": [],
+  "httpMethods": [],
+  "urls": []
+}

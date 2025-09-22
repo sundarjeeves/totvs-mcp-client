@@ -1,0 +1,27 @@
+TOTVS Distribution & Logistics API Documentation
+===============================================
+
+APIS FOUND:
+1. TOTVS DEVELOPERS (H1)
+2. API (H5)
+3. Processos seletivos (venda online de cursos) (H1)
+4. Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) (P)
+5. Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em: (DIV)
+6. Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em: (DIV)
+7. Cotação de Compra (H1)
+8. Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. (P)
+9. AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em: (DIV)
+10. AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em: (DIV)
+11. Appointment (H1)
+12. Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS (P)
+13. Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em: (DIV)
+14. Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em: (DIV)
+15. Insumos para Projetos (H1)
+16. Versão: 1.000 Descrição: API de insumos para projetos (P)
+17. Equipment Resource Type API (H1)
+18. Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em: (DIV)
+19. Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em: (DIV)
+20. Centro de Custo (H1)
+21. Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. (P)
+22. Carregar mais APIs (PO-BUTTON)
+

@@ -1,0 +1,43 @@
+{
+  "category": "Construção e Projetos",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-15",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    },
+    {
+      "id": "api-16",
+      "title": "Insumos para Projetos",
+      "description": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Construção e Projetos"
+      ],
+      "groups": [
+        "+ 0",
+        "Construção e Projetos",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:51:34.950Z"
+}

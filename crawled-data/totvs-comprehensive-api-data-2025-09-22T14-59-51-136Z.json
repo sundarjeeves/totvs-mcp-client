@@ -1,0 +1,224 @@
+{
+  "timestamp": "2025-09-22T14:59:51.137Z",
+  "source": "https://api.totvs.com.br/referencelist",
+  "categories": [],
+  "products": [],
+  "apis": [
+    {
+      "id": "api-3",
+      "title": "Apontamento de Visita",
+      "description": "Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Apontamento de VisitaVersão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "api-4",
+      "title": "Apontamento de Visita",
+      "description": "Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Apontamento de VisitaVersão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "api-7",
+      "title": "Conta Corrente Cooperado",
+      "description": "Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado",
+      "version": "1.100",
+      "availableIn": [
+        "Central de Obrigacoes - DIOPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Conta Corrente CooperadoVersão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado Disponível em:Central de Obrigacoes - DIOPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-8",
+      "title": "Conta Corrente Cooperado",
+      "description": "Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado",
+      "version": "1.100",
+      "availableIn": [
+        "Central de Obrigacoes - DIOPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Conta Corrente CooperadoVersão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado Disponível em:Central de Obrigacoes - DIOPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-11",
+      "title": "Pedidos",
+      "description": "Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Winthor",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "PedidosVersão: 1.000 Descrição: API de Pedidos de Venda TOTVS Disponível em:Winthor+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-12",
+      "title": "Pedidos",
+      "description": "Versão: 1.000 Descrição: API de Pedidos de Venda TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Winthor",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "PedidosVersão: 1.000 Descrição: API de Pedidos de Venda TOTVS Disponível em:Winthor+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-15",
+      "title": "Prazo permanência",
+      "description": "Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência",
+      "version": "2.000",
+      "availableIn": [
+        "Sara",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Prazo permanênciaVersão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência Disponível em:Sara+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-16",
+      "title": "Prazo permanência",
+      "description": "Versão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência",
+      "version": "2.000",
+      "availableIn": [
+        "Sara",
+        "Distribuição e Logística"
+      ],
+      "groups": [
+        "+ 0",
+        "Distribuição e Logística",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Prazo permanênciaVersão: 2.000 Descrição: API para Consulta RFB - 2.2.9 - Prazo Permanência Disponível em:Sara+ 0Também disponível em:Agrupadores:Distribuição e Logística+ 0Também disponível em:"
+    },
+    {
+      "id": "api-19",
+      "title": "FreightInvoices",
+      "description": "Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Gestão de Frete Embarcador"
+      ],
+      "groups": [
+        "+ 0",
+        "Gestão de Frete Embarcador",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "FreightInvoicesVersão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Gestão de Frete Embarcador+ 0Também disponível em:"
+    },
+    {
+      "id": "api-20",
+      "title": "FreightInvoices",
+      "description": "Versão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Gestão de Frete Embarcador"
+      ],
+      "groups": [
+        "+ 0",
+        "Gestão de Frete Embarcador",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "FreightInvoicesVersão: 1.000 Descrição: API para o cadastro de fatura de frete no SIGAGFE - TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Gestão de Frete Embarcador+ 0Também disponível em:"
+    },
+    {
+      "id": "api-23",
+      "title": "CoverageModuleGroup",
+      "description": "Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "GPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "CoverageModuleGroupVersão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS Disponível em:GPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-24",
+      "title": "CoverageModuleGroup",
+      "description": "Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "GPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CoverageModuleGroupVersão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS Disponível em:GPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    }
+  ]
+}

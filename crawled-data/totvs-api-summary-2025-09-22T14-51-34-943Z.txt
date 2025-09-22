@@ -1,0 +1,88 @@
+TOTVS API Comprehensive Summary
+================================
+
+Total APIs Found: 12
+Total Categories: 0
+Total Products: 0
+
+CATEGORIES:
+
+PRODUCTS:
+
+API DETAILS:
+1. Processos seletivos (venda online de cursos)
+   Version: 1.000
+   Available in: RM, Educacional
+   Groups: + 0, Educacional, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)
+
+2. Processos seletivos (venda online de cursos)
+   Version: 1.000
+   Available in: RM, Educacional
+   Groups: + 0, Educacional, + 0
+   Description: Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)
+
+3. Cotação de Compra
+   Version: 1.000
+   Available in: Logix, Supply Chain
+   Groups: + 0, Supply Chain, + 0
+   Description: Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.
+
+4. Cotação de Compra
+   Version: 1.000
+   Available in: Logix, Supply Chain
+   Groups: + 0, Supply Chain, + 0
+   Description: Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.
+
+5. Appointment
+   Version: 1.000
+   Available in: RM, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS
+
+6. Appointment
+   Version: 1.000
+   Available in: RM, Saúde
+   Groups: + 0, Saúde, + 0
+   Description: Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS
+
+7. Insumos para Projetos
+   Version: 1.000
+   Available in: RM, Construção e Projetos
+   Groups: + 0, Construção e Projetos, + 0
+   Description: Versão: 1.000 Descrição: API de insumos para projetos
+
+8. Insumos para Projetos
+   Version: 1.000
+   Available in: RM, Construção e Projetos
+   Groups: + 0, Construção e Projetos, + 0
+   Description: Versão: 1.000 Descrição: API de insumos para projetos
+
+9. Equipment Resource Type API
+   Version: 1.000
+   Available in: AgriAPI, Agroindústria
+   Groups: + 0, Agroindústria, + 0
+   Description: Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.
+
+Below is a list of available REST API call for business agriculture resources.
+
+10. Equipment Resource Type API
+   Version: 1.000
+   Available in: AgriAPI, Agroindústria
+   Groups: + 0, Agroindústria, + 0
+   Description: Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.
+
+Below is a list of available REST API call for business agriculture resources.
+
+11. Centro de Custo
+   Version: 1.000
+   Available in: Protheus, RM, Serviços
+   Groups: Serviços, + 0
+   Description: Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.
+
+12. Centro de Custo
+   Version: 1.000
+   Available in: Protheus, RM, Serviços
+   Groups: Serviços, + 0
+   Description: Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.
+

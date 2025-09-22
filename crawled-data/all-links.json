@@ -1,0 +1,200 @@
+[
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/",
+    "text": "API REFERENCE",
+    "onclick": null,
+    "className": "nav-item nav-link",
+    "id": "",
+    "index": 0
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/SelectionProcessExplorer_v1_000.json",
+    "text": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 1
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/Quotation_v1_000.json",
+    "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 2
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/Appointment_v1_000.json",
+    "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 3
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/ProjectInputs_v1_000.json",
+    "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 4
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/EquipmentResourceType_v1_000.json",
+    "text": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 5
+  },
+  {
+    "type": "a[href]",
+    "href": "https://api.totvs.com.br/apidetails/CostCenter_v1_000.json",
+    "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 6
+  },
+  {
+    "type": "a[href]",
+    "href": "https://www.totvs.com/",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 7
+  },
+  {
+    "type": "a[href]",
+    "href": "https://www.facebook.com/developertotvs/",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 8
+  },
+  {
+    "type": "a[href]",
+    "href": "https://github.com/totvs",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 9
+  },
+  {
+    "type": "a[href]",
+    "href": "https://medium.com/devtotvs",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 10
+  },
+  {
+    "type": "a[href]",
+    "href": "https://www.youtube.com/Totvs",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 11
+  },
+  {
+    "type": "a[href]",
+    "href": "https://totvscst.zendesk.com/hc/pt-br/#home",
+    "text": "",
+    "onclick": null,
+    "className": "",
+    "id": "",
+    "index": 12
+  },
+  {
+    "type": "a[href]",
+    "href": "https://www.totvs.com/termos-de-uso/",
+    "text": "Termos de uso",
+    "onclick": null,
+    "className": "text-footer",
+    "id": "",
+    "index": 13
+  },
+  {
+    "type": "a[href]",
+    "href": "https://www.totvs.com/politica-de-privacidade/",
+    "text": "Política de privacidade",
+    "onclick": null,
+    "className": "text-footer",
+    "id": "",
+    "index": 14
+  },
+  {
+    "type": "a[href]",
+    "href": "https://totvs.gupy.io/?utm_source=totvs-developers&utm_medium=TOTVS%20Developers",
+    "text": "Trabalhe conosco",
+    "onclick": null,
+    "className": "text-footer",
+    "id": "",
+    "index": 15
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 0
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 1
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 2
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 3
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 4
+  },
+  {
+    "type": ".card",
+    "href": null,
+    "text": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+    "onclick": null,
+    "className": "card",
+    "id": "",
+    "index": 5
+  }
+]

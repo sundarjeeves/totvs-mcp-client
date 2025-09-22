@@ -1,0 +1,43 @@
+{
+  "category": "Saúde",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-11",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-12",
+      "title": "Appointment",
+      "description": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:51:34.950Z"
+}

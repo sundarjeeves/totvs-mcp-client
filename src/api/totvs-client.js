@@ -1,15 +1,14 @@
 import axios from 'axios';
-import { TOTVSHealthClient } from './health.js';
-import { TOTVSServicesClient } from './services.js';
-import { TOTVSCustomersClient } from './customers.js';
-import { TOTVSProductsClient } from './products.js';
-import { TOTVSFinancialClient } from './financial.js';
-import { TOTVSAgribusinessClient } from './agribusiness.js';
-import { TOTVSHumanResourcesClient } from './human-resources.js';
-import { TOTVSManufacturingClient } from './manufacturing.js';
-import { TOTVSEducationalClient } from './educational.js';
-import { TOTVSDistributionLogisticsClient } from './distribution-logistics.js';
+import { TOTVSAPIManager } from './index.js';
 
+/**
+ * TOTVS API Client
+ * 
+ * This is the main client for interacting with TOTVS APIs.
+ * It provides authentication, HTTP client functionality, and access to all TOTVS API categories.
+ * 
+ * @class TOTVSAPIClient
+ */
 export class TOTVSAPIClient {
   constructor(config) {
     this.config = config;
@@ -18,19 +17,9 @@ export class TOTVSAPIClient {
     this.clientSecret = config.clientSecret;
     this.accessToken = null;
     this.refreshToken = null;
-    this.tokenExpiry = null;
     
-    // Initialize specialized clients
-    this.health = new TOTVSHealthClient(this);
-    this.services = new TOTVSServicesClient(this);
-    this.customers = new TOTVSCustomersClient(this);
-    this.products = new TOTVSProductsClient(this);
-    this.financial = new TOTVSFinancialClient(this);
-    this.agribusiness = new TOTVSAgribusinessClient(this);
-    this.humanResources = new TOTVSHumanResourcesClient(this);
-    this.manufacturing = new TOTVSManufacturingClient(this);
-    this.educational = new TOTVSEducationalClient(this);
-    this.distributionLogistics = new TOTVSDistributionLogisticsClient(this);
+    // Initialize the comprehensive API manager
+    this.apiManager = new TOTVSAPIManager(this);
     
     // Initialize axios instance
     this.axios = axios.create({
@@ -78,315 +67,201 @@ export class TOTVSAPIClient {
   // ========================================
   // AUTHENTICATION METHODS
   // ========================================
-  
-  async authenticate() {
+
+  /**
+   * Authenticate with TOTVS API
+   * @param {string} username - Username
+   * @param {string} password - Password
+   * @returns {Promise<Object>} Authentication response
+   */
+  async authenticate(username, password) {
     try {
-      const response = await this.axios.post('/oauth/token', {
-        grant_type: 'client_credentials',
-        client_id: this.clientId,
-        client_secret: this.clientSecret
+      const response = await this.axios.post('/auth/login', {
+        username,
+        password,
+        clientId: this.clientId,
+        clientSecret: this.clientSecret
       });
       
-      this.accessToken = response.data.access_token;
-      this.refreshToken = response.data.refresh_token;
-      this.tokenExpiry = Date.now() + (response.data.expires_in * 1000);
+      this.accessToken = response.data.accessToken;
+      this.refreshToken = response.data.refreshToken;
       
       return response.data;
     } catch (error) {
-      throw new Error(`Authentication failed: ${error.message}`);
+      throw new Error(`Authentication failed: ${error.response?.data?.message || error.message}`);
     }
   }
-  
+
+  /**
+   * Refresh access token
+   * @returns {Promise<Object>} Token refresh response
+   */
   async refreshAccessToken() {
-    if (!this.refreshToken) {
-      throw new Error('No refresh token available');
-    }
-    
     try {
-      const response = await this.axios.post('/oauth/token', {
-        grant_type: 'refresh_token',
-        refresh_token: this.refreshToken
+      const response = await this.axios.post('/auth/refresh', {
+        refreshToken: this.refreshToken,
+        clientId: this.clientId,
+        clientSecret: this.clientSecret
       });
       
-      this.accessToken = response.data.access_token;
-      this.refreshToken = response.data.refresh_token;
-      this.tokenExpiry = Date.now() + (response.data.expires_in * 1000);
+      this.accessToken = response.data.accessToken;
+      this.refreshToken = response.data.refreshToken;
       
       return response.data;
     } catch (error) {
-      throw new Error(`Token refresh failed: ${error.message}`);
+      throw new Error(`Token refresh failed: ${error.response?.data?.message || error.message}`);
     }
   }
-  
-  isTokenExpired() {
-    return !this.tokenExpiry || Date.now() >= this.tokenExpiry;
+
+  /**
+   * Logout from TOTVS API
+   * @returns {Promise<Object>} Logout response
+   */
+  async logout() {
+    try {
+      const response = await this.axios.post('/auth/logout', {
+        refreshToken: this.refreshToken
+      });
+      
+      this.accessToken = null;
+      this.refreshToken = null;
+      
+      return response.data;
+    } catch (error) {
+      throw new Error(`Logout failed: ${error.response?.data?.message || error.message}`);
+    }
   }
 
   // ========================================
-  // BASE HTTP METHODS
+  // HTTP CLIENT METHODS
   // ========================================
-  
+
+  /**
+   * Make a GET request
+   * @param {string} endpoint - API endpoint
+   * @param {Object} params - Query parameters
+   * @returns {Promise<Object>} API response
+   */
   async get(endpoint, params = {}) {
     try {
-      if (this.isTokenExpired()) {
-        await this.authenticate();
-      }
-      
       const response = await this.axios.get(endpoint, { params });
       return response.data;
     } catch (error) {
-      throw new Error(`GET request failed: ${error.message}`);
+      throw new Error(`GET request failed: ${error.response?.data?.message || error.message}`);
     }
   }
-  
-  async post(endpoint, data = {}) {
+
+  /**
+   * Make a POST request
+   * @param {string} endpoint - API endpoint
+   * @param {Object} data - Request data
+   * @returns {Promise<Object>} API response
+   */
+  async post(endpoint, data) {
     try {
-      if (this.isTokenExpired()) {
-        await this.authenticate();
-      }
-      
       const response = await this.axios.post(endpoint, data);
       return response.data;
     } catch (error) {
-      throw new Error(`POST request failed: ${error.message}`);
+      throw new Error(`POST request failed: ${error.response?.data?.message || error.message}`);
     }
   }
-  
-  async put(endpoint, data = {}) {
+
+  /**
+   * Make a PUT request
+   * @param {string} endpoint - API endpoint
+   * @param {Object} data - Request data
+   * @returns {Promise<Object>} API response
+   */
+  async put(endpoint, data) {
     try {
-      if (this.isTokenExpired()) {
-        await this.authenticate();
-      }
-      
       const response = await this.axios.put(endpoint, data);
       return response.data;
     } catch (error) {
-      throw new Error(`PUT request failed: ${error.message}`);
+      throw new Error(`PUT request failed: ${error.response?.data?.message || error.message}`);
     }
   }
-  
-  async patch(endpoint, data = {}) {
-    try {
-      if (this.isTokenExpired()) {
-        await this.authenticate();
-      }
-      
-      const response = await this.axios.patch(endpoint, data);
-      return response.data;
-    } catch (error) {
-      throw new Error(`PATCH request failed: ${error.message}`);
-    }
-  }
-  
+
+  /**
+   * Make a DELETE request
+   * @param {string} endpoint - API endpoint
+   * @returns {Promise<Object>} API response
+   */
   async delete(endpoint) {
     try {
-      if (this.isTokenExpired()) {
-        await this.authenticate();
-      }
-      
       const response = await this.axios.delete(endpoint);
       return response.data;
     } catch (error) {
-      throw new Error(`DELETE request failed: ${error.message}`);
+      throw new Error(`DELETE request failed: ${error.response?.data?.message || error.message}`);
     }
   }
 
   // ========================================
-  // LEGACY METHODS (for backward compatibility)
-  // These methods are now delegated to specialized clients
+  // API CATEGORY ACCESS METHODS
   // ========================================
-  
-  // Health endpoints (delegated to health client)
-  async getHealthStatus() {
-    return this.health.getHealthStatus();
+
+  /**
+   * Get the comprehensive API manager
+   * @returns {TOTVSAPIManager} API manager instance
+   */
+  getAPIManager() {
+    return this.apiManager;
   }
-  
-  async getHealthDetailed() {
-    return this.health.getHealthDetailed();
+
+  /**
+   * Get Health APIs client
+   * @returns {TOTVSSaudeClient} Health APIs client
+   */
+  getHealthClient() {
+    return this.apiManager.getSaudeClient();
   }
-  
-  async getHealthMetrics() {
-    return this.health.getHealthMetrics();
+
+  /**
+   * Get Services APIs client
+   * @returns {TOTVSServicosClient} Services APIs client
+   */
+  getServicesClient() {
+    return this.apiManager.getServicosClient();
   }
-  
-  // Services endpoints (delegated to services client)
-  async getServices() {
-    return this.services.getServices();
+
+  /**
+   * Get General APIs client
+   * @returns {TOTVSGeralClient} General APIs client
+   */
+  getGeneralClient() {
+    return this.apiManager.getGeralClient();
   }
-  
-  async getServiceStatus(serviceName) {
-    return this.services.getServiceStatus(serviceName);
+
+  // ========================================
+  // UTILITY METHODS
+  // ========================================
+
+  /**
+   * Check if client is authenticated
+   * @returns {boolean} Authentication status
+   */
+  isAuthenticated() {
+    return !!this.accessToken;
   }
-  
-  async getServiceHealth(serviceName) {
-    return this.services.getServiceHealth(serviceName);
+
+  /**
+   * Get current access token
+   * @returns {string|null} Access token
+   */
+  getAccessToken() {
+    return this.accessToken;
   }
-  
-  async getServiceMetrics(serviceName) {
-    return this.services.getServiceMetrics(serviceName);
+
+  /**
+   * Get API information
+   * @returns {Object} API information
+   */
+  getAPIInfo() {
+    return {
+      baseURL: this.baseURL,
+      isAuthenticated: this.isAuthenticated(),
+      totalAPIs: this.apiManager.getTotalAPICount(),
+      categories: this.apiManager.getAvailableCategories(),
+      apiCounts: this.apiManager.getAPICountsByCategory()
+    };
   }
-  
-  async getServiceLogs(serviceName, params = {}) {
-    return this.services.getServiceLogs(serviceName, params);
-  }
-  
-  // Customer endpoints (delegated to customers client)
-  async getCustomers(params = {}) {
-    return this.customers.getCustomers(params);
-  }
-  
-  async getCustomer(id) {
-    return this.customers.getCustomer(id);
-  }
-  
-  async createCustomer(customerData) {
-    return this.customers.createCustomer(customerData);
-  }
-  
-  async updateCustomer(id, customerData) {
-    return this.customers.updateCustomer(id, customerData);
-  }
-  
-  async deleteCustomer(id) {
-    return this.customers.deleteCustomer(id);
-  }
-  
-  async patchCustomer(id, customerData) {
-    return this.customers.patchCustomer(id, customerData);
-  }
-  
-  // Product endpoints (delegated to products client)
-  async getProducts(params = {}) {
-    return this.products.getProducts(params);
-  }
-  
-  async getProduct(id) {
-    return this.products.getProduct(id);
-  }
-  
-  async createProduct(productData) {
-    return this.products.createProduct(productData);
-  }
-  
-  async updateProduct(id, productData) {
-    return this.products.updateProduct(id, productData);
-  }
-  
-  async deleteProduct(id) {
-    return this.products.deleteProduct(id);
-  }
-  
-  async patchProduct(id, productData) {
-    return this.products.patchProduct(id, productData);
-  }
-  
-  // Financial endpoints (delegated to financial client)
-  async getChartOfAccounts(params = {}) {
-    return this.financial.getChartOfAccounts(params);
-  }
-  
-  async getGeneralLedger(params = {}) {
-    return this.financial.getGeneralLedger(params);
-  }
-  
-  async getJournalEntries(params = {}) {
-    return this.financial.getJournalEntries(params);
-  }
-  
-  // Agribusiness endpoints (delegated to agribusiness client)
-  async getFarms(params = {}) {
-    return this.agribusiness.getFarms(params);
-  }
-  
-  async getCrops(params = {}) {
-    return this.agribusiness.getCrops(params);
-  }
-  
-  async getLivestock(params = {}) {
-    return this.agribusiness.getLivestock(params);
-  }
-  
-  // Human Resources endpoints (delegated to human resources client)
-  async getEmployees(params = {}) {
-    return this.humanResources.getEmployees(params);
-  }
-  
-  async getEmployee(id) {
-    return this.humanResources.getEmployee(id);
-  }
-  
-  async createEmployee(employeeData) {
-    return this.humanResources.createEmployee(employeeData);
-  }
-  
-  async updateEmployee(id, employeeData) {
-    return this.humanResources.updateEmployee(id, employeeData);
-  }
-  
-  async deleteEmployee(id) {
-    return this.humanResources.deleteEmployee(id);
-  }
-  
-  // Manufacturing endpoints (delegated to manufacturing client)
-  async getProductionPlans(params = {}) {
-    return this.manufacturing.getProductionPlans(params);
-  }
-  
-  async getWorkOrders(params = {}) {
-    return this.manufacturing.getWorkOrders(params);
-  }
-  
-  async getBillsOfMaterials(params = {}) {
-    return this.manufacturing.getBillsOfMaterials(params);
-  }
-  
-  async getQualityInspections(params = {}) {
-    return this.manufacturing.getQualityInspections(params);
-  }
-  
-  async getEquipment(params = {}) {
-    return this.manufacturing.getEquipment(params);
-  }
-  
-  // Educational endpoints (delegated to educational client)
-  async getStudents(params = {}) {
-    return this.educational.getStudents(params);
-  }
-  
-  async getCourses(params = {}) {
-    return this.educational.getCourses(params);
-  }
-  
-  async getClasses(params = {}) {
-    return this.educational.getClasses(params);
-  }
-  
-  async getFaculty(params = {}) {
-    return this.educational.getFaculty(params);
-  }
-  
-  async getEnrollments(params = {}) {
-    return this.educational.getEnrollments(params);
-  }
-  
-  // Distribution & Logistics endpoints (delegated to distribution logistics client)
-  async getWarehouses(params = {}) {
-    return this.distributionLogistics.getWarehouses(params);
-  }
-  
-  async getVehicles(params = {}) {
-    return this.distributionLogistics.getVehicles(params);
-  }
-  
-  async getRoutes(params = {}) {
-    return this.distributionLogistics.getRoutes(params);
-  }
-  
-  async getShipments(params = {}) {
-    return this.distributionLogistics.getShipments(params);
-  }
-  
-  async getSupplyChains(params = {}) {
-    return this.distributionLogistics.getSupplyChains(params);
-  }
-} 
+}

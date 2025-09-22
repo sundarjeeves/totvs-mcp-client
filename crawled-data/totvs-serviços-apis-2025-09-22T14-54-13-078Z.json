@@ -1,0 +1,43 @@
+{
+  "category": "Serviços",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-23",
+      "title": "Centro de Custo",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "api-24",
+      "title": "Centro de Custo",
+      "description": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "RM",
+        "Serviços"
+      ],
+      "groups": [
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:54:13.086Z"
+}

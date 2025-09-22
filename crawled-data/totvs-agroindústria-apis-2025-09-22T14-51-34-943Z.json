@@ -1,0 +1,43 @@
+{
+  "category": "Agroindústria",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-19",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    },
+    {
+      "id": "api-20",
+      "title": "Equipment Resource Type API",
+      "description": "Versão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources.",
+      "version": "1.000",
+      "availableIn": [
+        "AgriAPI",
+        "Agroindústria"
+      ],
+      "groups": [
+        "+ 0",
+        "Agroindústria",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:51:34.950Z"
+}

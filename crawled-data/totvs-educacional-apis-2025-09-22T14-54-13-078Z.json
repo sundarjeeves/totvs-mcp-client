@@ -1,0 +1,43 @@
+{
+  "category": "Educacional",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-3",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    },
+    {
+      "id": "api-4",
+      "title": "Processos seletivos (venda online de cursos)",
+      "description": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "version": "1.000",
+      "availableIn": [
+        "RM",
+        "Educacional"
+      ],
+      "groups": [
+        "+ 0",
+        "Educacional",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:54:13.085Z"
+}

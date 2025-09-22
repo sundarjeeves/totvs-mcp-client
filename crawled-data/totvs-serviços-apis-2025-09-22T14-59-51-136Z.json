@@ -1,0 +1,43 @@
+{
+  "category": "Serviços",
+  "count": 2,
+  "apis": [
+    {
+      "id": "api-3",
+      "title": "Apontamento de Visita",
+      "description": "Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Apontamento de VisitaVersão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    },
+    {
+      "id": "api-4",
+      "title": "Apontamento de Visita",
+      "description": "Versão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "Protheus",
+        "Serviços"
+      ],
+      "groups": [
+        "+ 0",
+        "Serviços",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Apontamento de VisitaVersão: 1.000 Descrição: API para a entidade Apontamento de Visita (annotation) para produtos TOTVS Disponível em:Protheus+ 0Também disponível em:Agrupadores:Serviços+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:59:51.138Z"
+}

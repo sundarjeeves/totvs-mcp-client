@@ -1,0 +1,142 @@
+{
+  "categories": [],
+  "apis": [
+    {
+      "id": 0,
+      "title": "TOTVS DEVELOPERS",
+      "element": "H1",
+      "className": ""
+    },
+    {
+      "id": 1,
+      "title": "API",
+      "element": "H5",
+      "className": ""
+    },
+    {
+      "id": 5,
+      "title": "Processos seletivos (venda online de cursos)",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 6,
+      "title": "Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos)",
+      "element": "P",
+      "className": "card-description nowrap"
+    },
+    {
+      "id": 7,
+      "title": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card-holder"
+    },
+    {
+      "id": 8,
+      "title": "Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card"
+    },
+    {
+      "id": 9,
+      "title": "Cotação de Compra",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 10,
+      "title": "Versão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra.",
+      "element": "P",
+      "className": "card-description nowrap"
+    },
+    {
+      "id": 11,
+      "title": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card-holder"
+    },
+    {
+      "id": 12,
+      "title": "AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card"
+    },
+    {
+      "id": 13,
+      "title": "Appointment",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 14,
+      "title": "Versão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS",
+      "element": "P",
+      "className": "card-description nowrap"
+    },
+    {
+      "id": 15,
+      "title": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card-holder"
+    },
+    {
+      "id": 16,
+      "title": "Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card"
+    },
+    {
+      "id": 17,
+      "title": "Insumos para Projetos",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 18,
+      "title": "Versão: 1.000 Descrição: API de insumos para projetos",
+      "element": "P",
+      "className": "card-description nowrap"
+    },
+    {
+      "id": 21,
+      "title": "Equipment Resource Type API",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 23,
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card-holder"
+    },
+    {
+      "id": 24,
+      "title": "Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:",
+      "element": "DIV",
+      "className": "card"
+    },
+    {
+      "id": 25,
+      "title": "Centro de Custo",
+      "element": "H1",
+      "className": "nowrap"
+    },
+    {
+      "id": 26,
+      "title": "Versão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS.",
+      "element": "P",
+      "className": "card-description nowrap"
+    },
+    {
+      "id": 27,
+      "title": "Carregar mais APIs",
+      "element": "PO-BUTTON",
+      "className": "po-xl-7 po-lg-7 po-md-7 po-sm-12 button card-button card-button-position"
+    }
+  ],
+  "endpoints": [],
+  "allText": "\n  TOTVS DEVELOPERS API REFERENCEAPI Lista de APIs AgrupadoresSaúde (104)Serviços (58)Agroindústria (52)Construção e Projetos (41)Recursos Humanos (39)Manufatura (37)Educacional (36)Distribuição e Logística (29)Backoffice (17)Foundation (13)E-Commerce (9)Varejo (9)Gestão de Frete Embarcador (4)Supply Chain (4)Financeiro (3)Geral (3)Hospitais e Clínicas (3)Seviços (3)TMS (3)Compras (2)Fiscal (2)RH (2)HR (1)HealthCare (1)Logística (1)Quality (1)TAF (1)ProdutosRM (192)Protheus (123)Datasul (41)AgriAPI (40)Central de Obrigacoes - DIOPS (30)Logix (25)GPS (22)Sara (22)HAT (11)Winthor (7)RMS (6)ProSaude (5)PROXIMA-PIMS (4)Central de Obrigacoes - SIB (3)TotvsChecklist (3)Central de Obrigacoes - DMED (1)Central de Obrigacoes - Monitoramento (1)pims (1)Exibindo 6 de 478 Processos seletivos (venda online de cursos)Versão: 1.000 Descrição: API para a entidade de processos seletivos (venda online de cursos) Disponível em:RM+ 0Também disponível em:Agrupadores:Educacional+ 0Também disponível em: Cotação de CompraVersão: 1.000 Descrição: API para manutenção do cadastro de cotação de compra. Disponível em:Logix+ 0Também disponível em:Agrupadores:Supply Chain+ 0Também disponível em: AppointmentVersão: 1.000 Descrição: API para a Agendamento de Atendimentos para os produtos TOTVS Disponível em:RM+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em: Insumos para ProjetosVersão: 1.000 Descrição: API de insumos para projetos Disponível em:RM+ 0Também disponível em:Agrupadores:Construção e Projetos+ 0Também disponível em: Equipment Resource Type APIVersão: 1.000 Descrição: The TOTVS Agriculture API (aka T-Agri API) is a RESTFul API that provides entities and resources based on the agriculture context for TOTVS' solutions.\n\nBelow is a list of available REST API call for business agriculture resources. Disponível em:AgriAPI+ 0Também disponível em:Agrupadores:Agroindústria+ 0Também disponível em: Centro de CustoVersão: 1.000 Descrição: API para cadastro de Centro de Custo produtos TOTVS. Disponível em:Protheus+ 1Também disponível em:RMAgrupadores:Serviços+ 0Também disponível em:Carregar mais APIsNossos canais: | Termos de uso | Política de privacidade | Trabalhe conosco\n\n\n\n\n",
+  "apiPaths": [],
+  "httpMethods": [],
+  "urls": []
+}

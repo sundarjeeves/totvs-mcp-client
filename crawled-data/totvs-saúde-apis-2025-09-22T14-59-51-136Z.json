@@ -1,0 +1,79 @@
+{
+  "category": "Saúde",
+  "count": 4,
+  "apis": [
+    {
+      "id": "api-7",
+      "title": "Conta Corrente Cooperado",
+      "description": "Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado",
+      "version": "1.100",
+      "availableIn": [
+        "Central de Obrigacoes - DIOPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "Conta Corrente CooperadoVersão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado Disponível em:Central de Obrigacoes - DIOPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-8",
+      "title": "Conta Corrente Cooperado",
+      "description": "Versão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado",
+      "version": "1.100",
+      "availableIn": [
+        "Central de Obrigacoes - DIOPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "Conta Corrente CooperadoVersão: 1.100 Descrição: API para cadastro da entidade Conta Corrente Cooperado Disponível em:Central de Obrigacoes - DIOPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-23",
+      "title": "CoverageModuleGroup",
+      "description": "Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "GPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card-holder",
+      "fullText": "CoverageModuleGroupVersão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS Disponível em:GPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    },
+    {
+      "id": "api-24",
+      "title": "CoverageModuleGroup",
+      "description": "Versão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS",
+      "version": "1.000",
+      "availableIn": [
+        "GPS",
+        "Saúde"
+      ],
+      "groups": [
+        "+ 0",
+        "Saúde",
+        "+ 0"
+      ],
+      "element": "DIV",
+      "className": "card",
+      "fullText": "CoverageModuleGroupVersão: 1.000 Descrição: API para a entidade CoverageModuleGroup para produtos TOTVS Disponível em:GPS+ 0Também disponível em:Agrupadores:Saúde+ 0Também disponível em:"
+    }
+  ],
+  "timestamp": "2025-09-22T14:59:51.138Z"
+}
